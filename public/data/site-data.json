@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "lastUpdated": "2026-10-23T13:26:44.148Z",
+  "lastUpdated": "2026-12-31T22:04:47.862Z",
   "profile": {
     "name": "Noor Alam Khatri",
     "title": "Advocate High Court & Legal Consultant",
@@ -77,7 +77,7 @@
     "filePath": "site_data.json",
     "gitHubToken": "",
     "autoSync": true,
-    "lastSyncTime": "2026-10-23T13:26:44.148Z",
+    "lastSyncTime": "2026-12-31T22:04:47.862Z",
     "lastCommitHash": "Initial",
     "encodedSyncKey": "09091b00135c261c303435076851013a1a24030016123c0d1f35007173671a320612521447291b58"
   },
@@ -98,7 +98,20 @@
       "featured": false
     }
   ],
-  "consultations": [],
+  "consultations": [
+    {
+      "name": "Muhammad Nadeem Iqbal",
+      "email": "support@ezinvoice.pk",
+      "phone": "03145151055",
+      "category": "General Inquiry",
+      "urgency": "Standard",
+      "message": "Assalam o Alaikum Noor Alam Khatri Advocate & Law Consultant team,\n\nI'm Muhammad Nadeem Iqbal from EZ Suit (ezsuit.pk). We handle complete FBR Digital Invoicing setup for businesses in Pakistan: IRIS, PRAL integration, sandbox tests and the production token, usually within 24 hours.\n\nEZ Suit is cloud software for submitting sales tax invoices directly to FBR, with QR codes. It also includes POS, accounting and ERP, and supports both FBR and PRA.\n\n- Tax consultants and CA firms: manage all your clients from one dashboard, or offer it under your own brand with white labeling.\n- Software houses and ERP/POS vendors: connect your system through our REST API.\n- Already integrated with FBR? Migrate to EZ Suit for free.\n\nPricing is Rs 5,000 one-time setup plus Rs 1,000 per month per company.\n\nFor a free demo — WhatsApp chat: 0314 5151055 · WhatsApp call: 0333 5160416\n\nRegards,\nMuhammad Nadeem Iqbal\nEZ Suit",
+      "preferredDate": "",
+      "id": "consult-1798754687135",
+      "status": "New",
+      "createdAt": "2026-12-31T22:04:47.135Z"
+    }
+  ],
   "moderators": [
     {
       "id": "mod-superadmin-1",
